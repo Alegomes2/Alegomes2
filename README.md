@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou Alexandre Gomes!
 
-### 💻 Desenvolvedor Full Stack | React • TypeScript • Node.js • PostgreSQL • IA
+### 💻 Desenvolvedor Full Stack Júnior | React • TypeScript • Node.js • PostgreSQL • IA
 
 Desenvolvedor Full Stack em formação, focado na construção de **aplicações web, APIs, sistemas SaaS, automações e soluções baseadas em Inteligência Artificial**.
 
@@ -8,21 +8,21 @@ Gosto de transformar ideias e problemas reais em software, buscando sempre escre
 
 Atualmente estou aprofundando meus conhecimentos em **desenvolvimento Full Stack, arquitetura de aplicações, automação e Inteligência Artificial**, através de projetos práticos e desenvolvimento contínuo.
 
+📍 Rio de Janeiro/RJ • Disponível para oportunidades **remotas ou híbridas**
+
 > 🚀 **Construir. Aprender. Resolver problemas. Evoluir.**
 
 ---
 
 ## 🧠 Sobre mim
 
-* 💻 Desenvolvimento **Full Stack**
-* ⚛️ Desenvolvimento de interfaces modernas com **React e TypeScript**
-* 🔧 Construção de **APIs REST com Node.js e Express**
-* 🗄️ Desenvolvimento com **PostgreSQL, MongoDB e ORMs**
-* 🐳 Utilização de **Docker e containers** para ambientes de desenvolvimento
+* 💻 Desenvolvimento **Full Stack** com React, Node.js e APIs REST
+* 🚀 Sistema completo **em produção** (DevBurguer) e sistema comercial de agendamento em desenvolvimento (AGS Barbearia)
+* 🤖 Automação de **captação e qualificação de leads com n8n e IA**
+* 🗄️ **PostgreSQL e MongoDB**, com Sequelize e Mongoose
+* 🐳 **Docker** em nível básico, para ambientes de desenvolvimento
 * 🏗️ Interesse em **arquitetura, escalabilidade e qualidade de código**
-* 🤖 Estudando **Inteligência Artificial, AI Agents e automações**
-* 🔄 Desenvolvimento de soluções para **automatização de processos**
-* 📚 Em constante evolução através de projetos práticos e estudos
+* 📚 Estudo diário e projetos práticos para resolver problemas reais
 
 ---
 
@@ -56,7 +56,7 @@ Atualmente estou aprofundando meus conhecimentos em **desenvolvimento Full Stack
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
 </p>
 
-**PostgreSQL • MongoDB • Sequelize • Migrations • Seeders • Modelagem de dados**
+**PostgreSQL • MongoDB • Sequelize • Mongoose • Migrations • Seeders • Modelagem de dados**
 
 ### Automation & AI
 
@@ -75,13 +75,73 @@ Atualmente estou aprofundando meus conhecimentos em **desenvolvimento Full Stack
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
 </p>
 
-**Docker • Git • GitHub • VS Code • Insomnia • Beekeeper Studio**
+**Docker (básico) • Git • GitHub • VS Code • Insomnia • Beekeeper Studio**
 
 ---
 
 # 🚀 Projetos em destaque
 
-## 🤖 Gestiva
+## 🍔 DevBurguer
+
+**Aplicação Full Stack para gerenciamento de pedidos de uma hamburgueria, em produção.**
+
+Interface para clientes realizarem pedidos e painel administrativo para acompanhar e gerenciar a operação, com frontend, backend, banco de dados, autenticação e integração entre as camadas da aplicação.
+
+### Tecnologias
+
+`React` `JavaScript` `Node.js` `Express` `PostgreSQL` `Sequelize` `JWT` `Axios`
+
+### Principais conceitos aplicados
+
+* 🔐 Autenticação e autorização com JWT
+* 🌐 API REST
+* 👥 Gerenciamento de usuários
+* 🍔 Produtos, categorias e carrinho de compras
+* 🗄️ PostgreSQL com migrations e seeders
+* 🛡️ Proteção de rotas
+* 🔗 Integração Frontend + Backend
+
+🌐 **[Acessar aplicação](https://devburguer-interface-lovat.vercel.app/)** • 🔗 **[Frontend](https://github.com/Alegomes2/devburguer-interface)** • 🔗 **[API](https://github.com/Alegomes2/DevBurguer-Api)**
+
+---
+
+## 💈 AGS Barbearia
+
+**Sistema de agendamento para barbearias, em desenvolvimento.**
+
+Sistema Full Stack em três camadas: site público com agendamento, painel administrativo e API REST em Node.js/Express com Firebase/Firestore. O agendamento é feito sem conflito de horário, com validação de disponibilidade e preços no backend. Protótipo de automações em andamento: agente de agendamento, recaptura de clientes e acompanhamento pós-atendimento.
+
+### Tecnologias
+
+`Node.js` `Express` `Firebase` `Firestore` `JavaScript` `HTML` `CSS`
+
+### Principais funcionalidades
+
+* 📅 Agendamento online por profissional, serviço, data e horário
+* 🚫 Prevenção de conflito de horários no backend
+* 🛠️ Painel administrativo com agenda, clientes e relatórios
+* 🔐 Autenticação e controle de acesso por perfil
+* 🤖 Automações de atendimento em prototipação
+
+🌐 **[Acessar site](https://ags-barbearia-site.vercel.app/)** • 🔗 **[API no GitHub](https://github.com/Alegomes2/ags-barbearia-api)**
+
+---
+
+## 🤖 n8n Lead Capture AI
+
+**Automação de captação e qualificação de leads com IA.**
+
+Fluxo automatizado que captura empresas do Google Maps, usa IA para qualificar e enriquecer os dados e registra tudo em um CRM no Notion, com deduplicação automática.
+
+### Tecnologias
+
+`n8n` `Groq AI` `Notion API` `Google Maps` `Automação`
+
+🔗 **[Ver projeto no GitHub](https://github.com/Alegomes2/n8n-lead-capture-ai)**
+
+---
+
+## 📊 Gestiva
 
 Plataforma SaaS de gestão empresarial para organizar clientes, agenda, financeiro e automações em uma única interface, com dashboard, formulários validados e componentes reutilizáveis.
 
@@ -103,31 +163,6 @@ Plataforma SaaS de gestão empresarial para organizar clientes, agenda, financei
 
 ---
 
-## 🍔 DevBurguer
-
-**Aplicação Full Stack para gerenciamento de pedidos.**
-
-Projeto desenvolvido durante minha formação Full Stack, colocando em prática conceitos de **frontend, backend, banco de dados, autenticação e integração entre diferentes camadas da aplicação**.
-
-### Tecnologias
-
-`React` `JavaScript` `Node.js` `Express` `PostgreSQL` `Sequelize` `JWT` `Axios` `Docker`
-
-### Principais conceitos aplicados
-
-* 🔐 Autenticação e autorização
-* 🔑 JWT
-* 🌐 API REST
-* 👥 Gerenciamento de usuários
-* 🍔 Produtos e categorias
-* 🗄️ PostgreSQL
-* 🐳 Docker e ambientes containerizados
-* 🔄 Migrations e Seeders
-* 🛡️ Proteção de rotas
-* 🔗 Integração Frontend + Backend
-
----
-
 # 📈 Atualmente estudando
 
 Meu foco atual está em evoluir minhas habilidades e construir projetos cada vez mais próximos de aplicações reais.
@@ -136,8 +171,8 @@ Meu foco atual está em evoluir minhas habilidades e construir projetos cada vez
 Frontend       ███████████████████░░  React / TypeScript
 Backend        ████████████████░░░░░  Node.js / APIs REST
 Database       ███████████████░░░░░░  PostgreSQL / MongoDB
-Architecture   █████████████░░░░░░░░  Sistemas escaláveis
-DevOps         ████████████░░░░░░░░░  Docker / Containers
+Architecture   ████████████░░░░░░░░░  Sistemas escaláveis
+DevOps         ████████░░░░░░░░░░░░░  Docker / Containers
 Automation     ████████████░░░░░░░░░  n8n / Workflows
 AI             ███████████░░░░░░░░░░  AI Agents / Integrações
 ```
@@ -146,11 +181,11 @@ AI             ███████████░░░░░░░░░░  
 
 # 🎯 Objetivo profissional
 
-Busco oportunidades para atuar como **Desenvolvedor Full Stack**, contribuindo com projetos reais enquanto continuo evoluindo tecnicamente.
+Busco minha primeira oportunidade como **Desenvolvedor Full Stack Júnior** — remoto ou híbrido no Rio de Janeiro/RJ — contribuindo com projetos reais enquanto continuo evoluindo tecnicamente.
 
 Tenho especial interesse em ambientes onde possa trabalhar com:
 
-**Full Stack • React • TypeScript • Node.js • APIs • SaaS • Docker • Automação • Inteligência Artificial**
+**Full Stack • React • TypeScript • Node.js • APIs • SaaS • Automação • Inteligência Artificial**
 
 Meu objetivo é unir **desenvolvimento de software, automação e IA** para criar soluções que resolvam problemas reais e gerem valor para negócios e usuários.
 
@@ -192,6 +227,10 @@ Meu objetivo é unir **desenvolvimento de software, automação e IA** para cria
 
 <div align="center">
 
+<a href="https://ags-prime-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/Portf%C3%B3lio-Alexandre_Gomes-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
 <a href="https://www.linkedin.com/in/alexandregomessantos/">
   <img src="https://img.shields.io/badge/LinkedIn-Alexandre_Gomes-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
@@ -211,4 +250,3 @@ Meu objetivo é unir **desenvolvimento de software, automação e IA** para cria
 ⭐ **Se algum projeto for útil para você, considere deixar uma estrela!**
 
 </div>
-
