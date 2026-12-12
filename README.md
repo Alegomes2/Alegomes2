@@ -81,13 +81,9 @@ Atualmente estou aprofundando meus conhecimentos em **desenvolvimento Full Stack
 
 # 🚀 Projetos em destaque
 
-## 🤖 FlowAI SaaS
+## 🤖 Gestiva
 
-**Plataforma de gestão e automação inteligente em desenvolvimento.**
-
-Projeto SaaS criado com o objetivo de centralizar processos de gestão e, futuramente, integrar **automações e recursos de Inteligência Artificial**.
-
-O projeto utiliza uma arquitetura modular baseada em funcionalidades, priorizando **componentização, reutilização de código, tipagem, validação e manutenibilidade**.
+Plataforma SaaS de gestão empresarial para organizar clientes, agenda, financeiro e automações em uma única interface, com dashboard, formulários validados e componentes reutilizáveis.
 
 ### Tecnologias
 
@@ -103,7 +99,7 @@ O projeto utiliza uma arquitetura modular baseada em funcionalidades, priorizand
 * 🏗️ Arquitetura organizada por funcionalidades
 * 🔒 Tipagem e validação de dados
 
-🔗 **[Ver projeto no GitHub](https://github.com/Alegomes2/flowai-saas)**
+🔗 **[Ver projeto no GitHub](https://github.com/Alegomes2/gestiva)**
 
 ---
 
